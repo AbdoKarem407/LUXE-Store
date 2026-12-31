@@ -2,24 +2,20 @@ import React from 'react'
 import "./SaleBanner.css";
 export default function SaleBanner() {
   return (
-   
-    <section
-    
-      className=" SaleBanner"
-      id=" SaleBanner"
-      style={{
-        backgroundImage: "url('/background2.png')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        height: "0vh",
-        display: "flex",
-        alignItems: "center",
-        padding: "20vh",
-        color: "white",
-        
-      }}
-    >
-
+<section
+  className="SaleBanner"
+  id="SaleBanner"
+  style={{
+    backgroundImage: `url('${import.meta.env.BASE_URL}background2.png')`,
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    height: "0vh",
+    display: "flex",
+    alignItems: "center",
+    padding: "20vh",
+    color: "white",
+  }}
+>
       <div className='SaleBanner-text' >
        
         <p className='SaleBanner-p1'>Special Offer</p>
