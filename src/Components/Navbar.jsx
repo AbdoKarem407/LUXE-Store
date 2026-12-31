@@ -14,10 +14,10 @@ export default function Navbar() {
       </div>
 
       <nav className="luxe-navbar" aria-label="Main navigation">
-   <img
+<img
   className="luxe-image"
   src={`${import.meta.env.BASE_URL}img.svg`}
-  alt="logo"
+  alt="LUXE Logo"
 />
 
 <a
