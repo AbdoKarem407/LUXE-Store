@@ -1,0 +1,108 @@
+@media screen and (min-width: 280px) and (max-width: 1400px) {
+  .k2-footer-v1_component {
+    width: 100%;
+  }
+
+  .padding-global {
+    padding-left: clamp(15px, 4vw, 40px);
+    padding-right: clamp(15px, 4vw, 40px);
+  }
+
+  .padding-section-medium {
+    padding-top: clamp(40px, 6vw, 75px);
+    padding-bottom: clamp(40px, 6vw, 75px);
+  }
+
+  .k2-footer-v1_main-wrap {
+    gap: clamp(35px, 5vw, 65px);
+  }
+
+  .k2-footer-v1_top {
+    grid-template-columns: 1fr;
+    gap: clamp(30px, 4vw, 50px);
+  }
+
+  .k2-footer-v1_brand {
+    gap: clamp(14px, 2vw, 22px);
+  }
+
+  .k2-footer-v1_logo-link {
+    gap: clamp(8px, 1.5vw, 15px);
+  }
+
+  .k2-footer-v1_logo-link img {
+    width: clamp(45px, 5vw, 65px) !important;
+  }
+
+  .k2-footer-v1_logo-text {
+    font-size: clamp(32px, 4.3vw, 44px) !important;
+  }
+
+  .k2-footer-v1_blurb {
+    font-size: clamp(17px, 2vw, 21px);
+    max-width: 500px;
+    line-height: 1.6;
+  }
+
+  .k2-footer-v1_columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 3vw, 40px);
+  }
+
+  .k2-footer-v1_column {
+    gap: clamp(12px, 1.5vw, 18px);
+  }
+
+  .k2-footer-v1_column > div {
+    font-size: clamp(19px, 2.1vw, 23px);
+  }
+
+  .k2-footer-v1_link {
+    font-size: clamp(16px, 1.8vw, 19px);
+    line-height: 1.5;
+  }
+
+  .k2-footer-v1_bottom {
+    gap: clamp(18px, 2.5vw, 30px);
+    padding-top: clamp(20px, 3vw, 35px);
+  }
+
+  .k2-footer-v1_muted {
+    font-size: clamp(15px, 1.6vw, 18px);
+  }
+
+  .k2-footer-v1_legal {
+    gap: clamp(12px, 2vw, 25px);
+  }
+
+  .k2-footer-v1_legal .k2-footer-v1_link {
+    font-size: clamp(15px, 1.6vw, 18px);
+  }
+
+  .k2-footer-v1_social {
+    gap: clamp(8px, 1.2vw, 14px);
+  }
+
+  .k2-footer-v1_social-link {
+    width: clamp(32px, 4vw, 44px);
+    height: clamp(32px, 4vw, 44px);
+    padding: clamp(7px, 1vw, 11px);
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 479px) {
+  .k2-footer-v1_columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+  }
+
+  .k2-footer-v1_bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .k2-footer-v1_legal {
+    flex-wrap: wrap;
+  }
+}
