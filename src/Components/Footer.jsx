@@ -89,7 +89,11 @@ export default function Footer() {
               <div className="k2-footer-v1_top">
                 <div className="k2-footer-v1_brand">
                   <a href="#" className="k2-footer-v1_logo-link">
-                    <div> <img style={{width:'60px'}} className="luxe-image" src="image.svg" alt="logo" /></div>
+                    <div>   <img
+    style={{ width: "60px" }}
+    className="luxe-image"
+    src={`${import.meta.env.BASE_URL}image.svg`}
+    alt="logo"/></div>
                     <div style={{fontSize:'35px'}} className="k2-footer-v1_logo-text">LUXE</div>
                   </a>
                   <p className="k2-footer-v1_blurb text-color-alternate">We help teams launch fast, beautiful websites with Webflow.</p>
