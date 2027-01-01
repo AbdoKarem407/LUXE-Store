@@ -9,9 +9,9 @@ body {
 .hero {
   background-image: url('/background.png');
   background-size: cover;
-  background-position: center 76%;
-  min-height: 500px;
-  height: 70vh;
+  background-position: center 60%;
+  min-height: 650px;
+  height: 75vh;
   display: flex;
   align-items: center;
   padding: 0 clamp(30px, 10vw, 150px);
@@ -75,10 +75,10 @@ body {
 
 @media (max-width: 575px) {
   .hero {
-    min-height: 480px;
-    height: 75vh;
+    min-height: 580px;
+    height: 85vh;
     padding: 25px 18px;
-    background-position: 65% center;
+    background-position: 65% 60%;
     justify-content: center;
     text-align: center;
   }
@@ -118,10 +118,10 @@ body {
 
 @media (min-width: 576px) and (max-width: 767px) {
   .hero {
-    min-height: 480px;
-    height: 70vh;
+    min-height: 620px;
+    height: 85vh;
     padding: 30px;
-    background-position: 65% center;
+    background-position: 65% 60%;
     justify-content: center;
   }
 
@@ -158,10 +158,10 @@ body {
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .hero {
-    min-height: 540px;
-    height: 70vh;
+    min-height: 650px;
+    height: 80vh;
     padding: 0 5vw;
-    background-position: center;
+    background-position: center 60%;
   }
 
   .section-hero {
@@ -194,9 +194,10 @@ body {
 
 @media (min-width: 1024px) and (max-width: 1366px) {
   .hero {
-    min-height: 580px;
-    height: 72vh;
+    min-height: 700px;
+    height: 85vh;
     padding: 0 6vw;
+    background-position: center 60%;
   }
 
   .section-hero {
@@ -223,9 +224,10 @@ body {
 
 @media (min-width: 1367px) {
   .hero {
-    min-height: 620px;
-    height: 75vh;
+    min-height: 750px;
+    height: 85vh;
     padding: 0 10vw;
+    background-position: center 60%;
   }
 
   .section-hero {
