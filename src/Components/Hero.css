@@ -92,7 +92,7 @@ body {
   .hero-description {
     font-size: clamp(36px, 9vw, 48px);
     text-align: center;
-    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.20);
+    color:white;
   }
 
   .hero-description span {
