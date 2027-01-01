@@ -9,7 +9,7 @@ body {
 .hero {
   background-image: url('/background.png');
   background-size: cover;
-  background-position: center 64%;
+  background-position: center 50%;
   min-height: 500px;
   height: 70vh;
   display: flex;
