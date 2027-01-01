@@ -73,7 +73,7 @@ body {
 
 /* Small Mobile */
 
-@media (max-width: 575px) {
+@media (min-width:280px) and (max-width: 575px) {
   .hero {
     min-height: 580px;
     height: 85vh;
